@@ -1,0 +1,10 @@
+{
+  "per_user": [],
+  "per_ticker": {},
+  "overall": {
+    "Positive": 0,
+    "Negative": 0,
+    "Neutral": 0
+  },
+  "users_analysed": 0
+}

@@ -1,0 +1,36 @@
+[project]
+name = "assignment-conginest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # --- already present ---
+    "apify-client>=2.5.0",
+    "chromadb>=1.5.7",
+    "hermes-agent",
+    "matplotlib>=3.10.8",
+    "pandas>=3.0.2",
+    "pydantic>=2.12.5",
+    "pytest>=9.0.3",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+    "sec-api>=1.0.35",
+
+    # --- added from requirements.txt ---
+    "openai>=1.30.0",
+    "feedparser>=6.0.11",
+    "beautifulsoup4>=4.12.3",
+    "lxml>=5.2.0",
+    "gradio-client>=0.16.0",
+    "faiss-cpu>=1.8.0",
+    "sentence-transformers>=3.0.0",
+    "numpy>=1.26.0",
+    "pygwalker>=0.4.8",
+    "gradio>=4.42.0",
+    "rich>=13.7.0",
+    "tqdm>=4.66.0",
+]
+
+[tool.uv.sources]
+hermes-agent = { git = "https://github.com/NousResearch/hermes-agent.git" }

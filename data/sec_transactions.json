@@ -1,0 +1,122 @@
+[
+  {
+    "ticker": "LGHL",
+    "company": "Lion Group Holding Ltd",
+    "insider": "HRT FINANCIAL LP",
+    "relationship": "0",
+    "date": "2026-04-09",
+    "transaction": "Buy",
+    "shares": 1452.0,
+    "price_per_share": 0.89,
+    "dollar_value": 1292.28,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1475597/000147559726000014/primary_doc.xml"
+  },
+  {
+    "ticker": "LGHL",
+    "company": "Lion Group Holding Ltd",
+    "insider": "HRT FINANCIAL LP",
+    "relationship": "0",
+    "date": "2026-04-10",
+    "transaction": "Sell",
+    "shares": 39250.0,
+    "price_per_share": 0.88,
+    "dollar_value": 34540.0,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1475597/000147559726000014/primary_doc.xml"
+  },
+  {
+    "ticker": "TSM",
+    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "insider": "Mii Yuh-Jier",
+    "relationship": "EVP and Co-COO",
+    "date": "2026-04-09",
+    "transaction": "Buy",
+    "shares": 88.0,
+    "price_per_share": 57.87,
+    "dollar_value": 5092.5599999999995,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000179/wk-form4_1776080303.xml"
+  },
+  {
+    "ticker": "TSM",
+    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "insider": "Lu Lee-Chung",
+    "relationship": "VP",
+    "date": "2026-04-09",
+    "transaction": "Buy",
+    "shares": 65.0,
+    "price_per_share": 57.87,
+    "dollar_value": 3761.5499999999997,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000180/wk-form4_1776080309.xml"
+  },
+  {
+    "ticker": "TSM",
+    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "insider": "Hsu Kuo-Chin",
+    "relationship": "VP",
+    "date": "2026-04-09",
+    "transaction": "Buy",
+    "shares": 66.0,
+    "price_per_share": 57.87,
+    "dollar_value": 3819.4199999999996,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000171/wk-form4_1776080192.xml"
+  },
+  {
+    "ticker": "TSM",
+    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "insider": "Jang Syun-Ming",
+    "relationship": "VP",
+    "date": "2026-04-09",
+    "transaction": "Buy",
+    "shares": 62.0,
+    "price_per_share": 57.87,
+    "dollar_value": 3587.94,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000167/wk-form4_1776080165.xml"
+  },
+  {
+    "ticker": "TSM",
+    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "insider": "Wu Shien-Yang",
+    "relationship": "SVP",
+    "date": "2026-04-09",
+    "transaction": "Buy",
+    "shares": 71.0,
+    "price_per_share": 57.87,
+    "dollar_value": 4108.7699999999995,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000188/wk-form4_1776080395.xml"
+  },
+  {
+    "ticker": "TSM",
+    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "insider": "Chang Tzonz-Sheng",
+    "relationship": "SVP",
+    "date": "2026-04-09",
+    "transaction": "Buy",
+    "shares": 67.0,
+    "price_per_share": 57.87,
+    "dollar_value": 3877.29,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000143/wk-form4_1776079860.xml"
+  },
+  {
+    "ticker": "TSM",
+    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "insider": "Yeap Choh Fei",
+    "relationship": "SVP",
+    "date": "2026-04-09",
+    "transaction": "Buy",
+    "shares": 68.0,
+    "price_per_share": 57.87,
+    "dollar_value": 3935.16,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000189/wk-form4_1776080401.xml"
+  },
+  {
+    "ticker": "TSM",
+    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "insider": "Chuang Tzu-Sou",
+    "relationship": "VP",
+    "date": "2026-04-09",
+    "transaction": "Buy",
+    "shares": 58.0,
+    "price_per_share": 57.87,
+    "dollar_value": 3356.46,
+    "xml_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000155/wk-form4_1776079970.xml"
+  }
+]
